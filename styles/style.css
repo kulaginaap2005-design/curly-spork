@@ -1,0 +1,492 @@
+/* ========== ОБЩИЕ СТИЛИ ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #FFFFFF;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+.wrapper {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+.container {
+    width: calc(100% - clamp(40px, 4vw, 220px));
+    max-width: 925px;
+    margin: 0 auto;
+}
+
+/* ========== ШАПКА (FLEX) ========== */
+.header {
+    height: auto;
+    min-height: clamp(50px, 6vw, 71px);
+    background: #FFFFFF;
+    padding: clamp(8px, 1.5vw, 11px) 0;
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(10px, 2vw, 26px);
+}
+
+.logo {
+    font-family: 'Lora', serif;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 400;
+    color: #2c241f;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: clamp(12px, 2vw, 26px);
+}
+
+.nav a {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.5vw, 14px);
+    font-weight: 400;
+    text-decoration: none;
+    color: #4a3a34;
+}
+
+.btn-outline {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.5vw, 14px);
+    font-weight: 400;
+    background: transparent;
+    border: 1px solid #B47C5E;
+    padding: clamp(6px, 1vw, 9px) clamp(15px, 2.5vw, 30px);
+    border-radius: 100px;
+    color: #B47C5E;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* ========== БАННЕР (FLEX) ========== */
+.banner {
+    padding-top: clamp(60px, 9vw, 137px);
+    text-align: center;
+}
+
+.banner-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.banner-title {
+    font-family: 'Lora', serif;
+    font-size: clamp(20px, 3.5vw, 34px);
+    font-weight: 400;
+    color: #2c241f;
+    line-height: 1.2;
+    margin-bottom: 9px;
+}
+
+.banner-text {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+    width: min(413px, 85%);
+    margin: 0 auto clamp(15px, 3vw, 28px);
+}
+
+.btn-primary {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.5vw, 14px);
+    font-weight: 400;
+    background: #B47C5E;
+    border: none;
+    padding: clamp(6px, 1vw, 9px) clamp(15px, 2.5vw, 30px);
+    border-radius: 100px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ========== ЗАГОЛОВКИ СЕКЦИЙ ========== */
+.section-title-left {
+    font-family: 'Lora', serif;
+    font-size: clamp(16px, 2.8vw, 23px);
+    font-weight: 400;
+    color: #2c241f;
+    text-align: left;
+    margin-bottom: clamp(15px, 2.5vw, 23px);
+}
+
+/* ========== БЛОК "КАК МЫ РАБОТАЕМ" (GRID) ========== */
+.steps {
+    padding-top: clamp(60px, 9vw, 165px);
+}
+
+.steps-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(clamp(180px, 22vw, 299px), 1fr));
+    gap: clamp(10px, 1.8vw, 14px);
+}
+
+.step-card {
+    border: 1px solid #B47C5E;
+    border-radius: clamp(15px, 2.5vw, 23px);
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+}
+
+.step-image {
+    width: 100%;
+    aspect-ratio: 299 / 228;
+    object-fit: cover;
+    display: block;
+}
+
+.step-content {
+    padding: clamp(12px, 2vw, 17px) clamp(12px, 1.8vw, 14px) clamp(15px, 2.5vw, 23px) clamp(12px, 2vw, 17px);
+    flex: 1;
+}
+
+.step-content h3 {
+    font-family: 'Lora', serif;
+    font-size: clamp(13px, 2vw, 16px);
+    font-weight: 400;
+    margin-bottom: 6px;
+    color: #2c241f;
+}
+
+.step-content p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(11px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+    max-width: 90%;
+}
+
+/* ========== БЛОК "ЧТО ШЬЁМ" (GRID) ========== */
+.services {
+    padding-top: clamp(35px, 6vw, 74px);
+}
+
+.services-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(clamp(160px, 19vw, 220px), 1fr));
+    gap: clamp(10px, 1.8vw, 14px);
+}
+
+.service-card {
+    border: 1px solid #B47C5E;
+    border-radius: clamp(15px, 2.5vw, 23px);
+    overflow: hidden;
+    background: #FFFFFF;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-image {
+    width: 100%;
+    aspect-ratio: 220 / 199;
+    object-fit: cover;
+    display: block;
+}
+
+.service-content {
+    padding: clamp(12px, 1.8vw, 17px) clamp(10px, 1.3vw, 11px) clamp(15px, 2.5vw, 23px);
+    flex: 1;
+}
+
+.service-content h3 {
+    font-family: 'Lora', serif;
+    font-size: clamp(13px, 2vw, 16px);
+    font-weight: 400;
+    margin-bottom: clamp(12px, 2vw, 17px);
+    color: #2c241f;
+}
+
+.service-content p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(11px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+/* ========== БЛОК "О НАС" (GRID + FLEX) ========== */
+.about {
+    padding-top: clamp(35px, 6vw, 74px);
+}
+
+.about-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: clamp(20px, 5vw, 92px);
+    align-items: start;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 455 / 313;
+    object-fit: cover;
+    display: block;
+    border-radius: clamp(15px, 2.5vw, 23px);
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.about-content p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #4a3a34;
+    line-height: 1.6;
+    margin-bottom: clamp(15px, 2.5vw, 23px);
+}
+
+.stats {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(12px, 2vw, 17px);
+}
+
+.stat {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: clamp(10px, 1.5vw, 11px);
+}
+
+.stat-number {
+    font-family: 'Lora', serif;
+    font-size: clamp(16px, 2.8vw, 23px);
+    font-weight: 400;
+    color: #B47C5E;
+}
+
+.stat-label {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(11px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+}
+
+/* ========== БЛОГ НА ГЛАВНОЙ (GRID) ========== */
+.blog-section {
+    padding-top: clamp(35px, 6vw, 74px);
+}
+
+.blog-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(clamp(180px, 22vw, 299px), 1fr));
+    gap: clamp(10px, 1.8vw, 14px);
+}
+
+.blog-card {
+    border: 1px solid #B47C5E;
+    border-radius: clamp(15px, 2.5vw, 23px);
+    overflow: hidden;
+    background: #FFFFFF;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-image {
+    width: 100%;
+    aspect-ratio: 299 / 228;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-content {
+    padding: clamp(12px, 2vw, 17px) clamp(12px, 1.8vw, 14px) clamp(12px, 2vw, 17px) clamp(12px, 2vw, 17px);
+    flex: 1;
+}
+
+.blog-content h3 {
+    font-family: 'Lora', serif;
+    font-size: clamp(13px, 2vw, 16px);
+    font-weight: 400;
+    margin-bottom: 6px;
+    color: #2c241f;
+}
+
+.blog-content p {
+    display: none;
+}
+
+.read-link {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(11px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #B47C5E;
+    text-decoration: none;
+}
+
+/* ========== CTA-БЛОК (FLEX) ========== */
+.cta-section {
+    padding-top: clamp(35px, 6vw, 74px);
+}
+
+.cta-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(15px, 3vw, 21px);
+}
+
+.cta-text {
+    flex: 1;
+    min-width: 180px;
+}
+
+.cta-text h2 {
+    font-family: 'Lora', serif;
+    font-size: clamp(16px, 2.8vw, 23px);
+    font-weight: 400;
+    color: #2c241f;
+    margin-bottom: clamp(10px, 1.5vw, 11px);
+}
+
+.cta-text p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+    max-width: 534px;
+}
+
+/* ========== FAQ (FLEX) ========== */
+.faq {
+    padding-top: clamp(35px, 6vw, 74px);
+}
+
+.faq-list {
+    margin-top: clamp(30px, 5vw, 46px);
+}
+
+.faq-item {
+    margin-bottom: clamp(15px, 2.5vw, 23px);
+}
+
+.faq-question {
+    font-family: 'Lora', serif;
+    font-size: clamp(13px, 2vw, 16px);
+    font-weight: 400;
+    color: #2c241f;
+    margin-bottom: 6px;
+}
+
+.faq-answer {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(11px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+}
+
+.faq-divider {
+    height: 1px;
+    background-color: #B47C5E;
+    margin-bottom: clamp(12px, 2vw, 17px);
+}
+
+/* ========== ФУТЕР НА ВСЮ ШИРИНУ ========== */
+.footer {
+    background: #2A241F;
+    margin-top: clamp(40px, 8vw, 102px);
+    padding: clamp(30px, 5vw, 46px) 0 clamp(20px, 4vw, 34px);
+    width: 100%;
+}
+
+.footer-inner {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: clamp(15px, 3vw, 28px);
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-col-right {
+    align-items: flex-start;
+}
+
+.footer-logo {
+    font-family: 'Lora', serif;
+    font-size: clamp(16px, 2.8vw, 23px);
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-bottom: clamp(6px, 1.2vw, 9px);
+}
+
+.footer-title {
+    font-family: 'Lora', serif;
+    font-size: clamp(13px, 2vw, 16px);
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-bottom: clamp(10px, 1.5vw, 14px);
+    padding-top: clamp(3px, 0.8vw, 5px);
+}
+
+.footer-text {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(11px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-bottom: clamp(8px, 1.3vw, 11px);
+}
+
+.footer-btn {
+    align-self: flex-start;
+    white-space: nowrap;
+}
+
+/* ========== СТРАНИЦА "БЛОГ" ========== */
+.blog-header {
+    padding-top: clamp(35px, 6vw, 74px);
+    text-align: center;
+}
+
+.blog-header .banner-title {
+    font-family: 'Lora', serif;
+    font-size: clamp(20px, 3.5vw, 34px);
+    font-weight: 400;
+    color: #2c241f;
+    line-height: 1.2;
+    margin-bottom: 9px;
+}
+
+.blog-header .banner-text {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(12px, 1.3vw, 13px);
+    font-weight: 400;
+    color: #6b5b52;
+    width: min(413px, 85%);
+    margin: 0 auto;
+}
+
+.blog-articles {
+    padding-top: clamp(35px, 6vw, 74px);
+}

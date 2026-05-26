@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Записаться | Ателье FORMA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+
+
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">FORMA</a>
+                <div class="nav">
+                    <a href="index.html">Главная</a>
+                    <a href="index.html#services">Услуги</a>
+                    <a href="blog.html">Блог</a>
+                    <a href="index.html#faq">Вопросы</a>
+                    <button class="btn-outline" onclick="window.location.href='form.html'">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+
+
+        <section class="form-banner">
+            <div class="container">
+                <div class="form-banner-content">
+                    <h1 class="form-banner-title">Записаться на примерку</h1>
+                    <p class="form-banner-text">Оставьте свои контакты, и мы свяжемся с вами в ближайшее время для согласования даты и времени</p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="form-container">
+            <div class="container">
+                <div class="form-wrapper">
+                    <form class="appointment-form" id="appointmentForm" onsubmit="return submitForm(event)">
+
+
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Иван Иванов" value="Иван Иванов" readonly>
+                        </div>
+
+
+
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" value="+7 (999) 123-45-67" readonly>
+                        </div>
+
+
+
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="ivan@example.com" value="ivan@example.com" readonly>
+                        </div>
+
+
+
+                        <div class="form-group custom-select">
+                            <label for="service">Что вас интересует</label>
+                            <div class="select-wrapper">
+                                <input type="text" id="service" name="service" value="Базовый гардероб" readonly class="fake-select">
+                                <span class="select-arrow">›</span>
+                            </div>
+                        </div>
+
+
+
+                        <div class="form-group custom-select">
+                            <label for="date">Предпочтительная дата</label>
+                            <div class="select-wrapper">
+                                <input type="text" id="date" name="date" value="25 марта 2026" readonly class="fake-select">
+                                <span class="select-arrow">›</span>
+                            </div>
+                        </div>
+
+
+                        <div class="form-group custom-select">
+                            <label for="time">Выберите время</label>
+                            <div class="select-wrapper">
+                                <input type="text" id="time" name="time" value="15:00" readonly class="fake-select">
+                                <span class="select-arrow">›</span>
+                            </div>
+                        </div>
+
+
+
+                        <div class="form-group">
+                            <label for="comment">Комментарий</label>
+                            <textarea id="comment" name="comment" rows="4" placeholder="Расскажите о своих пожеланиях..." readonly>Расскажите о своих пожеланиях, особенностях фигуры или конкретной модели, которую вы хотели бы сшить</textarea>
+                        </div>
+
+
+
+                        <div class="form-group checkbox-group">
+                            <div class="custom-checkbox"></div>
+                            <label for="agree">Я согласен на обработку персональных данных</label>
+                        </div>
+
+
+
+                        <button type="submit" class="btn-primary form-submit">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-logo">FORMA</div>
+                    <div class="footer-text">Ателье точного кроя</div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-title">Контакты</div>
+                    <div class="footer-text">ул. Большая Морская, 18</div>
+                    <div class="footer-text">+7 (999) 123-45-67</div>
+                    <div class="footer-text">info@forma.ru</div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-title">Режим работы</div>
+                    <div class="footer-text">вторник – воскресенье</div>
+                    <div class="footer-text">11:00 – 20:00</div>
+                    <div class="footer-text">понедельник — выходной</div>
+                </div>
+                <div class="footer-col footer-col-right">
+                    <button class="btn-outline footer-btn" onclick="window.location.href='form.html'">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
